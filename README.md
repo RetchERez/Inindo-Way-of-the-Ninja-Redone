@@ -1,6 +1,6 @@
 # Inindo: Way of the Ninja Redone
 
-**Version 1.0** · SNES · By RetchERezzed
+**Version 1.0** Â· SNES Â· By RetchERezzed
 
 A quality-of-life and balance mod for Inindo: Way of the Ninja (USA) that cuts the grind and makes the endgame fair, while keeping the original story, maps, music, recruitment and saves
 
@@ -13,12 +13,12 @@ Get the patch from the [latest release](../../releases/latest); the ZIP contains
 ## Features
 
 - **One-hit protection**; a party member at full Health survives a single enemy weapon attack or critical hit with 1 HP
-- **Less grinding**; lower EXP requirements from Level 1 to Level 39
+- **Less grinding**; lower EXP requirements through Level 39
 - **Better start**; Gold 50 > 75, Health 25 > 30, Energy 10 > 12
 - **Run shortcut**; B + Direction as an extra running option
 - **Snappier menus**; faster field menus and inventory lists
 - **Faster battles**; shorter battle, EXP and level-up message delays
-- **Fairer bosses**; lower HP and stats for 12 late-game boss records
+- **Fairer bosses**; lower HP or stats for 12 late-game boss records
 - **Cheaper essentials**; seven recovery and equipment items cost less
 - **FastROM** enabled
 
@@ -38,7 +38,6 @@ Get the patch from the [latest release](../../releases/latest); the ZIP contains
 <details><summary>Boss stat changes</summary>
 
 ```
-Enemy                                 HP              Energy       Power       Defense     Speed
 Enemy                                 HP              Energy       Power       Defense     Speed
 Ashura                                2,000 > 1,700   0            220 > 175   170         100
 Nicolai                               500             112          200 > 175   160         90
