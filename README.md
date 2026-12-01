@@ -42,10 +42,10 @@ Enemy                                 HP              Energy       Power       D
 Ashura                                2,000 > 1,700   0            220 > 175   170         100
 Nicolai                               500             112          200 > 175   160         90
 Balioc                                1,400 > 1,280   220          120         180         100
-Abadon                                600 > 500       400 > 160    230 > 160   235 > 200   220 > 175
-Oda Nobunaga (final, sorcerer route)  700 > 650       80           240 > 165   242 > 205   230 > 175
-Mori Ranmaru                          600 > 500       400 > 160    235 > 160   230 > 200   220 > 175
-Oda Nobunaga (final, normal route)    800 > 650       0            240 > 165   240 > 205   235 > 175
+Abadon                                600 > 430       400 > 120    230 > 145   235 > 200   220 > 175
+Oda Nobunaga (final, sorcerer route)  700 > 560       80           240 > 150   242 > 205   230 > 160
+Mori Ranmaru                          600 > 430       400 > 120    235 > 145   230 > 200   220 > 175
+Oda Nobunaga (final, normal route)    800 > 560       0            240 > 150   240 > 205   235 > 160
 Mugenbo                               550 > 510       300          190 > 175   180         90
 Kidomaru                              650 > 600       300          170         170         80
 Kasumimaru                            450 > 425       200          170         150         75
@@ -196,7 +196,8 @@ Power Rod         9,200    8,500
 <img src="images/10_elder_warning.png" width="256"> <img src="images/11_soldiers.png" width="256"> <img src="images/12_ambush_battle.png" width="256">
 <img src="images/13_battle_hit.png" width="256"> <img src="images/06_iga_village.png" width="256"> <img src="images/14_level99_stats.png" width="256">
 <img src="images/20_world_map.png" width="256"> <img src="images/21_mountain_pass.png" width="256"> <img src="images/22_river_valley.png" width="256">
-<img src="images/23_dungeon.png" width="256"> <img src="images/24_cave_battle.png" width="256">
+<img src="images/23_dungeon.png" width="256"> <img src="images/24_cave_battle.png" width="256"> <img src="images/26_duel_mochizuki.png" width="256">
+<img src="images/25_riverside_gate.png" width="256"> <img src="images/27_ise_castle_town.png" width="256"> <img src="images/28_ise_inn_save.png" width="256">
 </p>
 
 ## Good to know
@@ -213,7 +214,7 @@ Power Rod         9,200    8,500
 | | CRC32 |
 |---|---|
 | Original ROM (USA, headerless, 1,048,576 bytes) | `543F3327` |
-| Patched ROM | `D34EBD67` |
+| Patched ROM | `8F8582C8` |
 
 No game ROM, save file or emulator is included in this repository
 
