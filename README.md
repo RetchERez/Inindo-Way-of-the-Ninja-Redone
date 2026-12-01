@@ -184,7 +184,7 @@ Power Rod         9,200    8,500
 <details><summary>Other changes</summary>
 
 - Starting Gold 50 > 75, Health 25 > 30, Energy 10 > 12
-- B + Direction runs; R + Direction still works and B still cancels menus
+- B + Direction runs at double walking speed; R + Direction keeps the original faster run and B still cancels menus
 - Faster cursor movement in selected field menus and inventory lists
 - Shorter waits on selected battle, EXP and level-up messages
 - FastROM mode enabled
@@ -213,7 +213,7 @@ Power Rod         9,200    8,500
 | | CRC32 |
 |---|---|
 | Original ROM (USA, headerless, 1,048,576 bytes) | `543F3327` |
-| Patched ROM | `2C329549` |
+| Patched ROM | `D34EBD67` |
 
 No game ROM, save file or emulator is included in this repository
 
