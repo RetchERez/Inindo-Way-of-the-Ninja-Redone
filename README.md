@@ -195,6 +195,8 @@ Power Rod         9,200    8,500
 <p align="center">
 <img src="images/10_elder_warning.png" width="256"> <img src="images/11_soldiers.png" width="256"> <img src="images/12_ambush_battle.png" width="256">
 <img src="images/13_battle_hit.png" width="256"> <img src="images/06_iga_village.png" width="256"> <img src="images/14_level99_stats.png" width="256">
+<img src="images/20_world_map.png" width="256"> <img src="images/21_mountain_pass.png" width="256"> <img src="images/22_river_valley.png" width="256">
+<img src="images/23_dungeon.png" width="256"> <img src="images/24_cave_battle.png" width="256">
 </p>
 
 ## Good to know
