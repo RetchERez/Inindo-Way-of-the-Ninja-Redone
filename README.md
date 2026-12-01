@@ -12,7 +12,7 @@ Get the patch from the [latest release](../../releases/latest); the ZIP contains
 
 ## Features
 
-- **One-hit protection**; a party member at full Health survives a single enemy weapon attack or critical hit with 1 HP
+- **One-hit protection**; a party member at full Health survives any single enemy attack, critical hit or spell with 1 HP
 - **Less grinding**; lower EXP requirements through Level 39
 - **Better start**; Gold 50 > 75, Health 25 > 30, Energy 10 > 12
 - **Run shortcut**; B + Direction as an extra running option
@@ -29,7 +29,7 @@ Get the patch from the [latest release](../../releases/latest); the ZIP contains
 <details><summary>One-hit protection</summary>
 
 - Applies when a party member is at full Health
-- A single enemy weapon attack or critical hit leaves them at 1 HP instead of knocking them out
+- A single enemy attack, critical hit or spell leaves them at 1 HP instead of knocking them out
 - A wounded party member can still be knocked out
 - A second hit in the same round can still knock them out
 - Enemy Health, healing, spells and critical hit chances work as before
@@ -189,6 +189,13 @@ Power Rod         9,200    8,500
 - Shorter waits on selected battle, EXP and level-up messages
 - FastROM mode enabled
 </details>
+
+## Screenshots
+
+<p align="center">
+<img src="images/10_elder_warning.png" width="256"> <img src="images/11_soldiers.png" width="256"> <img src="images/12_ambush_battle.png" width="256">
+<img src="images/13_battle_hit.png" width="256"> <img src="images/06_iga_village.png" width="256"> <img src="images/14_level99_stats.png" width="256">
+</p>
 
 ## Good to know
 
