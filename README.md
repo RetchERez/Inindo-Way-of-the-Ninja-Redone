@@ -197,7 +197,7 @@ Power Rod         9,200    8,500
 <img src="images/13_battle_hit.png" width="256"> <img src="images/06_iga_village.png" width="256"> <img src="images/14_level99_stats.png" width="256">
 <img src="images/20_world_map.png" width="256"> <img src="images/21_mountain_pass.png" width="256"> <img src="images/22_river_valley.png" width="256">
 <img src="images/23_dungeon.png" width="256"> <img src="images/24_cave_battle.png" width="256"> <img src="images/26_duel_mochizuki.png" width="256">
-<img src="images/25_riverside_gate.png" width="256"> <img src="images/27_ise_castle_town.png" width="256"> <img src="images/28_ise_inn_save.png" width="256">
+<img src="images/25_riverside_gate.png" width="256"> <img src="images/27_ise_castle_town.png" width="256"> <img src="images/28_ise_inn_save.png" width="256"> <img src="images/29_shop_prices.png" width="256">
 </p>
 
 ## Good to know
