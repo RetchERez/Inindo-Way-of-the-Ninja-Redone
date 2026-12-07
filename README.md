@@ -44,8 +44,8 @@ Nicolai                               500             112          200 > 175   1
 Balioc                                1,400 > 1,280   220          120         180         100
 Abadon                                600 > 430       400 > 120    230 > 145   235 > 200   220 > 175
 Oda Nobunaga (final, sorcerer route)  700 > 560       80           240 > 150   242 > 205   230 > 160
-Mori Ranmaru                          600 > 430       400 > 120    235 > 145   230 > 200   220 > 175
-Oda Nobunaga (final, normal route)    800 > 560       0            240 > 150   240 > 205   235 > 160
+Mori Ranmaru                          600 > 264       400 > 74     235 > 89    230 > 200   220 > 107
+Oda Nobunaga (final, normal route)    800 > 344       0            240 > 92    240 > 205   235 > 98
 Mugenbo                               550 > 510       300          190 > 175   180         90
 Kidomaru                              650 > 600       300          170         170         80
 Kasumimaru                            450 > 425       200          170         150         75
@@ -214,7 +214,7 @@ Power Rod         9,200    8,500
 | | CRC32 |
 |---|---|
 | Original ROM (USA, headerless, 1,048,576 bytes) | `543F3327` |
-| Patched ROM | `8F8582C8` |
+| Patched ROM | `7EC4F912` |
 
 No game ROM, save file or emulator is included in this repository
 
