@@ -219,3 +219,7 @@ Power Rod         9,200    8,500
 No game ROM, save file or emulator is included in this repository
 
 <p align="center"><img src="images/01_intro.png" width="384"> <img src="images/06_iga_village.png" width="384"></p>
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
